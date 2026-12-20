@@ -1,10 +1,10 @@
-# 🛡️ DIO Agent · Especialização em Análise de Vulnerabilidades
+# DIO Agent · Especialização em Análise de Vulnerabilidades
 
 > Uma especialização do **DIO Agent** (rodando no harness **Hermes**) que, em vez de responder direto, **entende o contexto, avalia impacto, probabilidade e severidade e orienta a correção**, sempre com foco defensivo e didático.
 
 ---
 
-## 📌 Sumário
+## Sumário
 
 1. [A especialização e por que ela existe](#-1-a-especialização-e-por-que-ela-existe)
 2. [Arquivos criados e alterados](#-2-arquivos-criados-e-alterados)
@@ -16,7 +16,7 @@
 
 ---
 
-## 🎯 1. A especialização e por que ela existe
+## 1. A especialização e por que ela existe
 
 **O que foi feito:** o agente base é um mentor educacional. Eu o especializei em **Segurança da Informação (AppSec / análise defensiva de vulnerabilidades)**.
 
@@ -37,16 +37,16 @@
 
 ---
 
-## 🗂️ 2. Arquivos criados e alterados
+## 2. Arquivos criados e alterados
 
 | Tipo | Arquivo | Ação | Função |
 |---|---|---|---|
-| Skill | `skills/vulnerability-analysis/SKILL.md` | ➕ Criado | Roteiro que o agente segue (regras defensivas, sem respostas prontas) |
-| Skill | `skills/vulnerability-analysis/README.md` | ➕ Criado | Explica a skill para pessoas |
-| Conhecimento | `agent/knowledge/security-basics.md` | ➕ Criado | Vulnerabilidade, ameaça, risco, tríade CIA e boas práticas |
-| Persona | `agent/persona.md` | ✏️ Alterado | Seção "Especialização em Segurança" |
-| Roteamento | `AGENTS.md` | ✏️ Alterado | Seção "Security Skills" indicando quando acionar a skill |
-| Teste | `agent/app.py` | ➕ Criado | Código vulnerável usado para testar o agente |
+| Skill | `skills/vulnerability-analysis/SKILL.md` | Criado | Roteiro que o agente segue (regras defensivas, sem respostas prontas) |
+| Skill | `skills/vulnerability-analysis/README.md` | Criado | Explica a skill para pessoas |
+| Conhecimento | `agent/knowledge/security-basics.md` | Criado | Vulnerabilidade, ameaça, risco, tríade CIA e boas práticas |
+| Persona | `agent/persona.md` | Alterado | Seção "Especialização em Segurança" |
+| Roteamento | `AGENTS.md` | Alterado | Seção "Security Skills" indicando quando acionar a skill |
+| Teste | `agent/app.py` | Criado | Código vulnerável usado para testar o agente |
 
 **Estrutura do repositório antes e depois:**
 
@@ -266,7 +266,7 @@ Utilize essa habilidade quando o usuário perguntar sobre:
 
 ---
 
-## ▶️ 3. Como rodar o agente no harness
+## 3. Como rodar o agente no harness
 
 ### Pré-requisitos
 
@@ -301,7 +301,7 @@ O agente lê `AGENTS.md` e `agent/persona.md` ao iniciar, e é isso que ativa a 
 
 ---
 
-## 🧪 4. Demonstração: do código vulnerável ao código corrigido
+## 4. Demonstração: do código vulnerável ao código corrigido
 
 ### 4.1 O código vulnerável (`agent/app.py`)
 
@@ -372,7 +372,7 @@ Tenho um servidor Ubuntu de laboratório exposto na internet. Como deixo ele mai
 
 ---
 
-## ⚖️ 6. Comparação com um chat genérico
+## 6. Comparação com um chat genérico
 
 A mesma pergunta do cenário acima, feita em um chat genérico, serve como contraste:
 
@@ -386,7 +386,7 @@ A mesma pergunta do cenário acima, feita em um chat genérico, serve como contr
 
 ---
 
-## 🚀 7. Melhoria escolhida
+## 7. Melhoria escolhida
 
 **Melhoria:** adicionar à skill uma **classificação estruturada de risco (impacto × probabilidade → severidade)** e a **referência a frameworks reconhecidos (MITRE ATT&CK e OWASP)** nas respostas.
 
